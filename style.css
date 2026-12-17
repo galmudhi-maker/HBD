@@ -1,0 +1,734 @@
+
+:root {
+    --pink: #e98ca9;
+    --dark: #a94069;
+    --light: #fff0f4;
+    --cream: #fff9f2;
+    --gold: #d4a64f;
+    --text: #714555;
+    --white: #fffdfd;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--light);
+    color: var(--text);
+    font-family: 'Cairo', sans-serif;
+    overflow-x: hidden;
+}
+
+.hidden {
+    display: none !important;
+}
+
+button {
+    font-family: 'Cairo', sans-serif;
+    cursor: pointer;
+}
+
+/* INTRO */
+
+.intro {
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+
+    background:
+        radial-gradient(circle at 20% 20%, #ffd2df, transparent 40%),
+        radial-gradient(circle at 80% 80%, #ffe5bd, transparent 40%),
+        #fff1f4;
+
+    transition: opacity 1s;
+}
+
+.intro-card {
+    text-align: center;
+    max-width: 550px;
+    width: 100%;
+    padding: 55px 25px;
+    border: 1px solid #e9b4c5;
+    background: #fffaf9;
+    box-shadow: 0 25px 80px #9d526b20;
+    border-radius: 20px;
+    animation: appear 1.3s ease;
+}
+
+.intro-crown {
+    color: var(--gold);
+    font-size: 35px;
+}
+
+.intro-top {
+    font-family: 'Playfair Display';
+    font-size: 9px;
+    letter-spacing: 3px;
+    margin-top: 15px;
+    color: var(--gold);
+}
+
+.intro-bow {
+    font-size: 60px;
+    margin: 30px 0;
+}
+
+.intro h1 {
+    font-family: 'Playfair Display';
+    font-size: clamp(45px, 10vw, 75px);
+    font-weight: 500;
+    color: var(--dark);
+}
+
+.intro p {
+    margin-top: 12px;
+    font-size: 14px;
+}
+
+.intro button {
+    display: block;
+    margin: 35px auto;
+    padding: 15px 35px;
+    border: none;
+    border-radius: 40px;
+    color: white;
+    background: linear-gradient(135deg, #b94370, #ec9ab4);
+    box-shadow: 0 10px 30px #bd597b40;
+    transition: .3s;
+}
+
+.intro button:hover {
+    transform: translateY(-5px);
+}
+
+.intro-bottom {
+    font-family: 'Playfair Display';
+    font-size: 9px;
+    letter-spacing: 3px;
+    color: #b48c98;
+}
+
+/* NAVIGATION */
+
+nav {
+    position: absolute;
+    top: 0;
+    width: 100%;
+    height: 75px;
+    z-index: 20;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 7%;
+    background: #fff9f2dc;
+    border-bottom: 1px solid #f1dce2;
+}
+
+.logo {
+    font-family: 'Playfair Display';
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: var(--dark);
+}
+
+.nav-label {
+    font-family: 'Playfair Display';
+    letter-spacing: 2px;
+    font-size: 10px;
+}
+
+.nav-music {
+    background: transparent;
+    border: 1px solid #e5afc0;
+    border-radius: 30px;
+    color: var(--dark);
+    padding: 8px 17px;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 100svh;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    text-align: center;
+    padding: 120px 20px 90px;
+
+    background:
+        radial-gradient(circle at 50% 50%, #ffdae6, transparent 65%),
+        linear-gradient(135deg, #fff4f3, #ffedf2);
+}
+
+.birthday-badge {
+    font-family: 'Playfair Display';
+    font-size: 10px;
+    letter-spacing: 3px;
+    color: var(--dark);
+    background: #fffafa;
+    padding: 12px 20px;
+    border-radius: 50px;
+    border: 1px solid #e9bdca;
+}
+
+.hero-crown {
+    color: var(--gold);
+    font-size: 55px;
+    margin-top: 30px;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display';
+    font-weight: 500;
+    font-size: clamp(45px, 10vw, 100px);
+    line-height: 1.3;
+    margin-top: 15px;
+}
+
+.hero h2 {
+    font-family: 'Playfair Display';
+    font-size: clamp(65px, 14vw, 135px);
+    font-style: italic;
+    font-weight: 500;
+    color: var(--dark);
+    line-height: 1.3;
+}
+
+.hero h2 span {
+    font-size: 35px;
+}
+
+.hero-line {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    color: var(--gold);
+    margin: 20px;
+}
+
+.hero-line span {
+    width: 50px;
+    height: 1px;
+    background: #d8b5a5;
+}
+
+.hero-ar {
+    font-size: 15px;
+    line-height: 2.3;
+}
+
+.hero-en {
+    font-family: 'Playfair Display';
+    font-style: italic;
+    font-size: 16px;
+    margin-top: 15px;
+    color: #a26b7d;
+}
+
+.hero-sparkle {
+    position: absolute;
+    color: var(--gold);
+    font-size: 40px;
+    animation: twinkle 3s infinite;
+}
+
+.sparkle-one {
+    top: 25%;
+    right: 12%;
+}
+
+.sparkle-two {
+    bottom: 23%;
+    left: 12%;
+}
+
+.scroll-down {
+    position: absolute;
+    bottom: 30px;
+    font-family: 'Playfair Display';
+    font-size: 9px;
+    letter-spacing: 3px;
+}
+
+.scroll-down span {
+    display: block;
+    margin-top: 10px;
+    animation: bounce 1.5s infinite;
+}
+
+/* GENERAL SECTIONS */
+
+section:not(.hero) {
+    padding: 100px 8%;
+}
+
+.section-label {
+    font-family: 'Playfair Display';
+    font-size: 10px;
+    letter-spacing: 3px;
+    color: var(--gold);
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+section h2 {
+    font-family: 'Playfair Display';
+    font-size: clamp(32px, 6vw, 55px);
+    font-weight: 500;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+section h2 em {
+    color: var(--dark);
+}
+
+section > p {
+    text-align: center;
+    font-size: 13px;
+    color: #987c84;
+    margin-bottom: 40px;
+}
+
+/* CELEBRATION */
+
+.celebration {
+    text-align: center;
+    background: var(--white);
+}
+
+.cake-box {
+    max-width: 550px;
+    margin: 50px auto 0;
+    padding: 50px 25px;
+    border-radius: 20px;
+    border: 1px solid #eac6d1;
+    background: linear-gradient(145deg, #fff0f4, #fff9ee);
+    box-shadow: 0 20px 50px #b45c7920;
+}
+
+.cake-decoration {
+    font-size: 22px;
+}
+
+.cake {
+    font-size: 95px;
+    margin: 20px;
+    animation: cakeBounce 3s infinite;
+}
+
+.cake-box h3 {
+    font-family: 'Playfair Display';
+    font-size: 25px;
+}
+
+.cake-box p {
+    font-size: 13px;
+    margin: 15px 0;
+}
+
+.cake-box button {
+    padding: 12px 30px;
+    color: white;
+    border: none;
+    border-radius: 40px;
+    background: var(--dark);
+    margin-top: 15px;
+}
+
+#wishMessage {
+    margin-top: 20px;
+    color: var(--dark);
+    font-weight: bold;
+}
+
+/* LETTER */
+
+.letter-section {
+    background: #ffe5ed;
+}
+
+.letter-card {
+    max-width: 680px;
+    margin: 45px auto 0;
+    padding: 50px clamp(25px, 7vw, 70px);
+    background: #fffdfb;
+    border-radius: 5px;
+    border-top: 5px solid var(--pink);
+    box-shadow: 0 20px 60px #a95b6f20;
+}
+
+.letter-top {
+    font-family: 'Playfair Display';
+    font-size: 10px;
+    letter-spacing: 3px;
+    color: var(--gold);
+}
+
+.letter-flower {
+    text-align: center;
+    font-size: 45px;
+    margin: 25px;
+}
+
+.letter-card p {
+    font-size: 14px;
+    line-height: 2.5;
+}
+
+.letter-sign {
+    font-family: 'Playfair Display';
+    font-style: italic;
+    color: var(--dark);
+    margin-top: 35px;
+}
+
+/* REASONS */
+
+.reasons {
+    background: #fffaf8;
+}
+
+.reasons-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    max-width: 850px;
+    margin: 50px auto 0;
+}
+
+.reason-card {
+    padding: 35px 20px;
+    text-align: center;
+    border: 1px solid #f0d5dd;
+    border-radius: 17px;
+    background: #fff0f4;
+    transition: .4s;
+}
+
+.reason-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px #bd718520;
+}
+
+.reason-card div {
+    font-size: 40px;
+}
+
+.reason-card h3 {
+    font-family: 'Playfair Display';
+    font-size: 23px;
+    margin: 15px;
+    direction: ltr;
+}
+
+.reason-card p {
+    font-size: 12px;
+    line-height: 2;
+}
+
+/* WISHES */
+
+.wishes {
+    background: #ffe5ed;
+    text-align: center;
+}
+
+.wish-list {
+    max-width: 650px;
+    margin: 45px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+}
+
+.wish-list div {
+    background: #fffafa;
+    padding: 17px;
+    border-radius: 10px;
+    font-size: 13px;
+    transition: .3s;
+}
+
+.wish-list div:hover {
+    transform: translateX(-5px);
+    color: var(--dark);
+}
+
+.english-wishes {
+    font-family: 'Playfair Display';
+    font-style: italic;
+    font-size: 19px;
+    color: var(--dark);
+    line-height: 2.2;
+    margin-top: 45px;
+}
+
+/* FINAL */
+
+.final {
+    min-height: 75vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    text-align: center;
+    background:
+        radial-gradient(circle at center, #ffd8e5, transparent 75%);
+}
+
+.final-decoration {
+    font-size: 65px;
+    margin-bottom: 25px;
+}
+
+.final > p {
+    line-height: 2.5;
+    font-size: 14px;
+}
+
+.final-hearts {
+    font-size: 45px;
+    color: var(--dark);
+    margin: 30px;
+    animation: heartbeat 2s infinite;
+}
+
+.final-name {
+    font-family: 'Playfair Display';
+    font-size: 35px;
+    letter-spacing: 8px;
+    color: var(--dark);
+}
+
+.final-caption {
+    font-family: 'Playfair Display';
+    font-size: 9px;
+    letter-spacing: 3px;
+    margin-top: 15px;
+    color: var(--gold);
+}
+
+.final button {
+    margin-top: 35px;
+    padding: 13px 30px;
+    color: white;
+    background: var(--dark);
+    border: none;
+    border-radius: 40px;
+}
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    background: #f5d9e1;
+    padding: 35px;
+    font-family: 'Playfair Display';
+    font-size: 10px;
+    letter-spacing: 3px;
+    line-height: 2.5;
+}
+
+footer span {
+    color: #a36d7e;
+    font-size: 8px;
+}
+
+/* MUSIC PLAYER */
+
+.music-player {
+    position: fixed;
+    bottom: 18px;
+    left: 15px;
+    z-index: 100;
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    padding: 10px 13px;
+    background: #fffafa;
+    border: 1px solid #edc2d0;
+    border-radius: 50px;
+    box-shadow: 0 8px 30px #a44c6920;
+    direction: ltr;
+}
+
+.music-disc {
+    width: 36px;
+    height: 36px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    color: white;
+    background: linear-gradient(135deg, #b94370, #f4a8bd);
+}
+
+.music-player.playing .music-disc {
+    animation: rotate 3s linear infinite;
+}
+
+.music-details {
+    display: flex;
+    flex-direction: column;
+    min-width: 75px;
+    font-size: 10px;
+}
+
+.music-details small {
+    color: #b28b96;
+}
+
+.music-player button {
+    border: none;
+    border-radius: 50%;
+    width: 28px;
+    height: 28px;
+    color: var(--dark);
+    background: #f9e0e7;
+}
+
+/* CONFETTI AND BALLOONS */
+
+.confetti-piece {
+    position: fixed;
+    top: -30px;
+    z-index: 999;
+    pointer-events: none;
+    animation: confettiFall linear forwards;
+}
+
+.balloon {
+    position: fixed;
+    bottom: -100px;
+    z-index: 0;
+    pointer-events: none;
+    animation: balloonUp linear forwards;
+}
+
+/* ANIMATIONS */
+
+@keyframes appear {
+    from { opacity: 0; transform: translateY(25px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes rotate {
+    to { transform: rotate(360deg); }
+}
+
+@keyframes twinkle {
+    50% { transform: scale(1.4); opacity: .5; }
+}
+
+@keyframes bounce {
+    50% { transform: translateY(8px); }
+}
+
+@keyframes cakeBounce {
+    50% { transform: translateY(-8px); }
+}
+
+@keyframes heartbeat {
+    50% { transform: scale(1.2); }
+}
+
+@keyframes confettiFall {
+    to {
+        transform: translateY(110vh) rotate(720deg);
+        opacity: 0;
+    }
+}
+
+@keyframes balloonUp {
+    to {
+        transform: translateY(-120vh) rotate(20deg);
+        opacity: 0;
+    }
+}
+
+/* MOBILE */
+
+@media(max-width:600px) {
+
+    nav {
+        padding: 0 5%;
+        height: 65px;
+    }
+
+    .nav-label {
+        font-size: 8px;
+        letter-spacing: 1px;
+    }
+
+    .hero h1 {
+        font-size: 47px;
+    }
+
+    .hero h2 {
+        font-size: 65px;
+    }
+
+    section:not(.hero) {
+        padding: 80px 6%;
+    }
+
+    .reasons-grid {
+        gap: 12px;
+    }
+
+    .reason-card {
+        padding: 25px 12px;
+    }
+
+    .reason-card h3 {
+        font-size: 19px;
+    }
+
+    .reason-card p {
+        font-size: 11px;
+    }
+
+    .letter-card {
+        padding: 35px 23px;
+    }
+
+    .music-player {
+        left: 8px;
+        bottom: 10px;
+        gap: 6px;
+        padding: 8px;
+    }
+
+    .music-details {
+        min-width: 65px;
+        font-size: 9px;
+    }
+
+    .music-player button {
+        width: 25px;
+        height: 25px;
+    }
+}
+
+@media(prefers-reduced-motion:reduce) {
+    *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+}
